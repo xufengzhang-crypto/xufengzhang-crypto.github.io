@@ -1,0 +1,50 @@
+/* Publication entries. */
+.paper-list { margin: 0; padding: 0; }
+.paper-item {
+    display: grid;
+    grid-template-columns: 140px minmax(0, 1fr);
+    gap: 25px;
+    align-items: baseline;
+    padding-bottom: 28px;
+    margin-bottom: 28px;
+    border-bottom: 1px solid var(--line);
+}
+.paper-item:last-child { border-bottom: 0; margin-bottom: 0; }
+.paper-venue { font-weight: bold; color: #444; font-size: .95rem; line-height: 1.4; }
+.paper-title { font-weight: bold; color: var(--heading); font-size: 1.05rem; line-height: 1.4; margin-bottom: 8px; }
+.paper-meta-row { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 6px 12px; }
+.paper-authors { color: #444; font-size: .95rem; line-height: 1.5; }
+.paper-links { display: flex; flex-wrap: wrap; gap: 6px 10px; font: .85rem/1.5 var(--font-mono); margin-left: auto; flex: 0 0 auto; padding-right: calc(11ch + 10px); max-width: 100%; }
+.paper-links a { border: 0; }
+.paper-links a:hover { text-decoration: underline; }
+/* Native disclosure, visually aligned with DOI/PDF links.
+   Add or remove the open attribute on each <details>. */
+.paper-details { position: relative; display: flow-root; }
+.paper-details > summary {
+    position: absolute;
+    right: 0;
+    top: -1.275rem;
+    /* The summary sits in the reserved space on the preceding link row. */
+    font: .85rem/1.5 var(--font-mono);
+    color: var(--link);
+    cursor: pointer;
+    list-style: none;
+    white-space: nowrap;
+    text-align: center;
+    transition: color .2s;
+}
+.paper-details > summary::-webkit-details-marker { display: none; }
+.paper-details > summary::before { content: "[+ "; }
+.paper-details[open] > summary::before { content: "[− "; }
+.paper-details > summary::after { content: "]"; }
+.paper-details > summary:hover { color: #000; text-decoration: underline; }
+.paper-description { margin-top: 12px; }
+.paper-description > p { margin: 0 0 .65em; }
+.paper-description > p:last-child { margin-bottom: 0; }
+
+@media (max-width: 700px) {
+    .paper-item { grid-template-columns: 1fr; gap: 8px; }
+    .paper-venue { font-size: .85rem; }
+    .paper-meta-row { align-items: flex-start; flex-direction: column; }
+    .paper-links { margin-left: 0; width: 100%; }
+}

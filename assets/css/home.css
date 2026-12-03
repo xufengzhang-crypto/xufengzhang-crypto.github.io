@@ -1,0 +1,27 @@
+/* Profile and academic links. */
+.profile-header {
+    display: flex;
+    align-items: flex-start;
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+.profile-img {
+    width: 220px;
+    height: auto;
+    flex-shrink: 0;
+    border: 1px solid #f0f0f0;
+    border-radius: 10px;
+}
+
+.profile-header > div { min-width: 0; }
+.profile-email { margin-bottom: 5px; overflow-wrap: anywhere; }
+.icon-links { display: flex; gap: 18px; margin-top: 15px; font-size: 1.5rem; }
+.icon-links a { color: #777; border: 0; }
+.icon-links a:hover { color: #222; }
+
+@media (max-width: 600px) {
+    .profile-header { flex-direction: column; align-items: center; gap: 20px; text-align: center; }
+    .profile-img { width: min(180px, 100%); }
+    .icon-links { justify-content: center; }
+}

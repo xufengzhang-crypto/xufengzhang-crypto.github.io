@@ -2,26 +2,29 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Xufeng Zhang | Home</title>
     <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="assets/css/home.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
 </head>
 <body>
 
-    <nav>
-        <a href="index.html" class="active">About Me</a>
+    <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.html" class="active" aria-current="page">About Me</a>
         <a href="publications.html">Publications</a>
         <!--<a href="teaching.html">Teaching & Service</a>-->
         <a href="talks.html">Talks</a>
-        <!--<a href="files/Xufeng_Zhang_CV.pdf" target="_blank">CV</a>-->
-        <a href="misc.html">Misc</a> </nav>
+        <!--<a href="files/Xufeng_Zhang_CV.pdf" target="_blank" rel="noopener noreferrer">CV</a>-->
+        <a href="misc.html">Misc</a>
+    </nav>
 
-    <div class="hero-banner"></div>
+    <div class="hero-banner" aria-hidden="true"></div>
 
-    <div class="container">
+    <main class="container">
         <div class="profile-header">
-            <img class="profile-img" src="pic/xufeng_zhang.jpg" alt="Xufeng Zhang" loading="lazy">
+            <img class="profile-img" src="pic/xufeng_zhang.jpg" alt="Xufeng Zhang">
             <div>
                 <h1>Xufeng Zhang (张旭枫)</h1>
                 <p>
@@ -29,24 +32,24 @@
                     <b>Universitat Rovira i Virgili</b><br>
                     Tarragona, Catalonia, Spain
                 </p>
-                <p style="margin-bottom: 5px;">
+                <p class="profile-email">
                     Email: xufengzhang.crypto [at] gmail.com
                 </p>
 
-                <div class="icon-links">
-                    <a href="https://scholar.google.com/citations?user=gxF4QGoAAAAJ" target="_blank" title="Google Scholar">
-                        <i class="ai ai-google-scholar"></i>
+                <div class="icon-links" aria-label="Academic profiles">
+                    <a href="https://scholar.google.com/citations?user=gxF4QGoAAAAJ" target="_blank" rel="noopener noreferrer" title="Google Scholar" aria-label="Google Scholar">
+                        <i class="ai ai-google-scholar" aria-hidden="true"></i>
                     </a>
 
-                    <a href="https://orcid.org/0009-0007-6221-5970" target="_blank" title="ORCID">
-                        <i class="ai ai-orcid"></i>
+                    <a href="https://orcid.org/0009-0007-6221-5970" target="_blank" rel="noopener noreferrer" title="ORCID" aria-label="ORCID">
+                        <i class="ai ai-orcid" aria-hidden="true"></i>
                     </a>
 
-                    <a href="https://dblp.org/pid/06/6196-2.html" target="_blank" title="DBLP">
-                        <i class="ai ai-dblp"></i>
+                    <a href="https://dblp.org/pid/06/6196-2.html" target="_blank" rel="noopener noreferrer" title="DBLP" aria-label="DBLP">
+                        <i class="ai ai-dblp" aria-hidden="true"></i>
                     </a>
 
-                    <!--<a href="https://github.com/xufengzhang-crypto" target="_blank" title="GitHub">
+                    <!--<a href="https://github.com/xufengzhang-crypto" target="_blank" rel="noopener noreferrer" title="GitHub">
                         <i class="fab fa-github"></i>
                     </a>-->
                 </div>
@@ -58,8 +61,8 @@
             I am a PhD student at Universitat Rovira i Virgili, where I am fortunate to be supervised by Prof. <a href="https://sites.google.com/site/oriolfv/">Oriol Farràs Ventura</a>.
         </p>
         <p>
-            I got my master's degree from Beijing Institute of Technology, supervised by Dr. <a href="https://bchainzhang.github.io/">Haibin Zhang</a>, Dr. <a href="https://fififish.github.io/sisiduan/">Sisi Duan</a> (Tsinghua University), and Prof. <a href="https://alex-zijian-zhang.github.io/">Zijian Zhang</a>. During this period, I spent several months as a R&D intern at Yangtze Delta Region Institute of Tsinghua University, hosted by Dr. <a href="https://bchainzhang.github.io/">Haibin Zhang</a>.
-            I received my bachelor's degree from Qinghai University, under the supervision of Prof. <a href="https://scholar.google.co.uk/citations?user=CHQEs38AAAAJ&hl=en">Yong Xie</a> and Dr. <a href="https://rujia.uk/">Rujia Li</a> (Tsinghua University).
+            I received my master's degree from Beijing Institute of Technology under the supervision of Dr. <a href="https://bchainzhang.github.io/">Haibin Zhang</a>, Dr. <a href="https://fififish.github.io/sisiduan/">Sisi Duan</a> (Tsinghua University), and Prof. <a href="https://alex-zijian-zhang.github.io/">Zijian Zhang</a>. During my master's studies, I spent several months as an R&D intern at the Yangtze Delta Region Institute of Tsinghua University, hosted by Dr. <a href="https://bchainzhang.github.io/">Haibin Zhang</a>.
+            I received my bachelor's degree from Qinghai University, under the supervision of Prof. <a href="https://scholar.google.com/citations?hl=en&user=CHQEs38AAAAJ">Yong Xie</a> and Dr. <a href="https://rujia.uk/">Rujia Li</a> (Tsinghua University).
         </p>
 
         <h2>News</h2>
@@ -72,18 +75,18 @@
         <h2>Research Interests</h2>
 
         <p>
-            My research interests lie in <b>theoretical and distributed cryptography</b>, with a particular focus on:
+            My research primarily focuses on <strong>secret sharing schemes</strong>,
+            particularly their combinatorial and algebraic foundations, efficient
+            constructions for general access structures, share complexity,
+            information ratios, and applications to cryptography.
+        </p>
+        <p>
+            I am also interested in other topics in theoretical and distributed
+            cryptography, including multiparty computation (MPC), Byzantine
+            agreement, broadcast, and consensus, threshold cryptography, and
+            zero-knowledge proofs (ZKPs).
         </p>
 
-        <ul>
-            <li>Secret Sharing</li>
-            <li>Multiparty Computation (MPC)</li>
-            <li>Byzantine Agreement, Broadcast, and Consensus (BFT)</li>
-            <li>Threshold Cryptography</li>
-            <li>Zero-Knowledge Proofs (ZKP)</li>
-        </ul>
-
-        <!--<p>My current research focuses on XXX.</p>-->
-    </div>
+    </main>
 </body>
 </html>

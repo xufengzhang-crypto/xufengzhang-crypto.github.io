@@ -2,51 +2,59 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Xufeng Zhang | Publications</title>
     <link rel="stylesheet" href="styles.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+    <link rel="stylesheet" href="assets/css/publications.css">
 </head>
 <body>
 
-    <nav>
+    <nav class="site-nav" aria-label="Main navigation">
         <a href="index.html">About Me</a>
-        <a href="publications.html" class="active">Publications</a>
+        <a href="publications.html" class="active" aria-current="page">Publications</a>
         <!--<a href="teaching.html">Teaching & Service</a>-->
         <a href="talks.html">Talks</a>
-        <!--<a href="files/Xufeng_Zhang_CV.pdf" target="_blank">CV</a>-->
+        <!--<a href="files/Xufeng_Zhang_CV.pdf" target="_blank" rel="noopener noreferrer">CV</a>-->
         <a href="misc.html">Misc</a>
     </nav>
 
-    <div class="hero-banner"></div>
+    <div class="hero-banner" aria-hidden="true"></div>
 
-    <div class="container">
+    <main class="container">
         <h2>Selected Publications</h2>
 
         <div class="paper-list">
 
-            <div class="paper-item">
-                <div class="paper-venue">IEEE SRDS 2025</div>           
+            <article class="paper-item">
+                <div class="paper-venue">IEEE SRDS 2025</div>
                 <div class="paper-content">
                     <div class="paper-title">
                         Randomized vs. Deterministic? Practical Randomized Synchronous BFT in Expected Constant Time
-                    </div>      
+                    </div>
                     <div class="paper-meta-row">
                         <div class="paper-authors">
                             <u>Xufeng Zhang</u>, Baohan Huang, Sisi Duan, Haibin Zhang
                         </div>
                         <div class="paper-links">
                             <a href="https://doi.org/10.1109/SRDS69199.2025.00016">[DOI]</a>
-                            <a href="https://eprint.iacr.org/2025/816">[eprint(full paper)]</a>
+                            <a href="https://eprint.iacr.org/2025/816">[ePrint]</a>
                         </div>
-                        <p>
-                            In this paper, we present a new randomized synchronous BFT paradigm with optimal resilience, expected O(1) time, and amortized O(n) message per block proposal, against strongly rushing adaptive adversaries. The paradigm reduces BFT to a new variant of multi-valued agreement having the non-intrusion property. To instantiate our BFT protocol, we also provide a binary agreement protocol and a multi-valued agreement protocol with fewer steps than those of Katz & Koo (CRYPTO 06) and ADDNR (FC 21).
-                        </p>
                     </div>
+                    <details class="paper-details" open>
+                        <summary>Details</summary>
+                        <div class="paper-description">
+                            <p>
+                                Deterministic synchronous BFT enjoys low communication costs but suffers from linear worst-case time complexity. Randomization overcomes this barrier, yet often introduces additional communication overhead. Can we get the best of both worlds?
+                            </p>
+                            <p>
+                                By reducing BFT to a new variant of MBA with the non-intrusion property, we develop a randomized synchronous BFT paradigm achieving optimal resilience, expected constant time, and linear amortized message complexity per block proposal. Along the way, we also design randomized BA and MBA protocols with fewer communication steps.
+                            </p>
+                        </div>
+                    </details>
                 </div>
-            </div>
+            </article>
 
-            <div class="paper-item">
+            <article class="paper-item">
                 <div class="paper-venue">ACISP 2024</div>
                 <div class="paper-content">
                     <div class="paper-title">
@@ -60,14 +68,19 @@
                             <a href="https://doi.org/10.1007/978-981-97-5101-3_1">[DOI]</a>
                             <a href="papers/ACISP_2024.pdf">[PDF]</a>
                         </div>
-                        <p>
-                            In this paper, we present a new primitive called threshold encryption with controlled authorization, combining threshold encryption and threshold proxy re-encryption. It allows a writer to decouple data encryption from later fine-grained data access authorization in distributed settings.
-                        </p>
                     </div>
+                    <details class="paper-details" open>
+                        <summary>Details</summary>
+                        <div class="paper-description">
+                            <p>
+                                How can we decouple encryption from the delegation of decryption power in threshold encryption? While threshold proxy re-encryption takes a reader-specific approach, we explore a different direction: threshold encryption with controlled authorization, where the writer can delegate decryption power at any time, independently of individual readers. This enables flexible, policy-based access control while preserving confidentiality against a coalition of all servers before delegation.
+                            </p>
+                        </div>
+                    </details>
                 </div>
-            </div>
+            </article>
 
         </div>
-    </div>
+    </main>
 </body>
 </html>
